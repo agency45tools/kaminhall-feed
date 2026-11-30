@@ -1,6 +1,6 @@
 {
   "total": 166,
-  "updatedAt": "2026-11-30T09:36:20Z",
+  "updatedAt": "2026-11-30T09:52:02Z",
   "data": [
     {
       "code": "G1-010",
@@ -1090,7 +1090,7 @@
       "price": 890,
       "old_price": null,
       "availability": true,
-      "stock": 2,
+      "stock": 1,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -1116,7 +1116,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 2
+          "stock": 1
         }
       ]
     },
