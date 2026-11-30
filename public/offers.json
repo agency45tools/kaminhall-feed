@@ -1,6 +1,6 @@
 {
   "total": 166,
-  "updatedAt": "2026-11-27T09:59:29Z",
+  "updatedAt": "2026-11-30T09:36:20Z",
   "data": [
     {
       "code": "G1-010",
@@ -2500,8 +2500,8 @@
     },
     {
       "code": "W1-004",
-      "price": 32069,
-      "old_price": 37728,
+      "price": 37728,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warranty_type": "manufacturer",
@@ -2527,10 +2527,10 @@
     },
     {
       "code": "W1-005",
-      "price": 29699,
-      "old_price": 36919,
+      "price": 36919,
+      "old_price": null,
       "availability": true,
-      "stock": 18,
+      "stock": 17,
       "warranty_type": "manufacturer",
       "warranty_period": 24,
       "days_to_dispatch": 2,
@@ -2548,7 +2548,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 18
+          "stock": 17
         }
       ]
     },
@@ -2689,8 +2689,8 @@
     },
     {
       "code": "W1-011",
-      "price": 48327,
-      "old_price": 56382,
+      "price": 56382,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warranty_type": "manufacturer",
@@ -2932,7 +2932,7 @@
       "price": 714,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 4,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -2958,7 +2958,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 5
+          "stock": 4
         }
       ]
     },
@@ -2999,8 +2999,8 @@
     },
     {
       "code": "W1-021",
-      "price": 749,
-      "old_price": 936,
+      "price": 936,
+      "old_price": null,
       "availability": true,
       "stock": 71,
       "warranty_type": "manufacturer",
@@ -3139,8 +3139,8 @@
     },
     {
       "code": "W1-025",
-      "price": 2399,
-      "old_price": 3000,
+      "price": 3000,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warranty_type": "manufacturer",
@@ -3174,8 +3174,8 @@
     },
     {
       "code": "W1-026",
-      "price": 4079,
-      "old_price": 5094,
+      "price": 5094,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warranty_type": "manufacturer",
@@ -3209,8 +3209,8 @@
     },
     {
       "code": "W1-027",
-      "price": 4749,
-      "old_price": 5940,
+      "price": 5940,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warranty_type": "manufacturer",
@@ -3341,8 +3341,8 @@
     },
     {
       "code": "W1-031",
-      "price": 568,
-      "old_price": 857,
+      "price": 857,
+      "old_price": null,
       "availability": true,
       "stock": 126,
       "warranty_type": "manufacturer",
@@ -3446,8 +3446,8 @@
     },
     {
       "code": "W1-034",
-      "price": 6258,
-      "old_price": 10434,
+      "price": 10434,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warranty_type": "manufacturer",
@@ -3605,8 +3605,8 @@
     },
     {
       "code": "W1-039",
-      "price": 5268,
-      "old_price": 7530,
+      "price": 7530,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warranty_type": "manufacturer",
@@ -4261,8 +4261,8 @@
     },
     {
       "code": "W1-059",
-      "price": 1329,
-      "old_price": 1860,
+      "price": 1860,
+      "old_price": null,
       "availability": true,
       "stock": 53,
       "warranty_type": "manufacturer",
@@ -4331,8 +4331,8 @@
     },
     {
       "code": "W1-061",
-      "price": 819,
-      "old_price": 1152,
+      "price": 1152,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warranty_type": "manufacturer",
@@ -4366,10 +4366,10 @@
     },
     {
       "code": "W1-062",
-      "price": 849,
-      "old_price": 1062,
+      "price": 1062,
+      "old_price": null,
       "availability": true,
-      "stock": 88,
+      "stock": 83,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4395,16 +4395,16 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 88
+          "stock": 83
         }
       ]
     },
     {
       "code": "W1-063",
-      "price": 789,
-      "old_price": 984,
+      "price": 984,
+      "old_price": null,
       "availability": true,
-      "stock": 71,
+      "stock": 70,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4430,14 +4430,14 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 71
+          "stock": 70
         }
       ]
     },
     {
       "code": "W1-064",
-      "price": 389,
-      "old_price": 492,
+      "price": 492,
+      "old_price": null,
       "availability": true,
       "stock": 94,
       "warranty_type": "manufacturer",
@@ -4471,10 +4471,10 @@
     },
     {
       "code": "W1-065",
-      "price": 2369,
-      "old_price": 2958,
+      "price": 2958,
+      "old_price": null,
       "availability": true,
-      "stock": 34,
+      "stock": 33,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4496,7 +4496,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 34
+          "stock": 33
         }
       ]
     },
@@ -4533,10 +4533,10 @@
     },
     {
       "code": "W1-067",
-      "price": 3349,
-      "old_price": 4188,
+      "price": 4188,
+      "old_price": null,
       "availability": true,
-      "stock": 45,
+      "stock": 42,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4558,14 +4558,14 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 45
+          "stock": 42
         }
       ]
     },
     {
       "code": "W1-068",
-      "price": 1189,
-      "old_price": 1482,
+      "price": 1482,
+      "old_price": null,
       "availability": true,
       "stock": 87,
       "warranty_type": "manufacturer",
@@ -4700,8 +4700,8 @@
     },
     {
       "code": "W1-072",
-      "price": 379,
-      "old_price": 480,
+      "price": 480,
+      "old_price": null,
       "availability": true,
       "stock": 95,
       "warranty_type": "manufacturer",
@@ -4836,10 +4836,10 @@
     },
     {
       "code": "W1-076",
-      "price": 2369,
-      "old_price": 2958,
+      "price": 2958,
+      "old_price": null,
       "availability": true,
-      "stock": 51,
+      "stock": 50,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4861,7 +4861,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 51
+          "stock": 50
         }
       ]
     },
@@ -4902,8 +4902,8 @@
     },
     {
       "code": "W1-078",
-      "price": 1969,
-      "old_price": 2466,
+      "price": 2466,
+      "old_price": null,
       "availability": true,
       "stock": 104,
       "warranty_type": "manufacturer",
@@ -4937,8 +4937,8 @@
     },
     {
       "code": "W1-079",
-      "price": 1609,
-      "old_price": 2298,
+      "price": 2298,
+      "old_price": null,
       "availability": true,
       "stock": 4,
       "warranty_type": "manufacturer",
@@ -5178,8 +5178,8 @@
     },
     {
       "code": "W1-086",
-      "price": 1933,
-      "old_price": 2760,
+      "price": 2760,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warranty_type": "manufacturer",
@@ -5212,7 +5212,7 @@
       "price": 5430,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 6,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -5234,14 +5234,14 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 5
+          "stock": 6
         }
       ]
     },
     {
       "code": "W1-088",
-      "price": 7689,
-      "old_price": 9618,
+      "price": 9618,
+      "old_price": null,
       "availability": true,
       "stock": 14,
       "warranty_type": "manufacturer",
@@ -5306,8 +5306,8 @@
     },
     {
       "code": "W1-090",
-      "price": 4758,
-      "old_price": 7320,
+      "price": 7320,
+      "old_price": null,
       "availability": true,
       "stock": 5,
       "warranty_type": "manufacturer",
@@ -5368,8 +5368,8 @@
     },
     {
       "code": "W1-092",
-      "price": 348,
-      "old_price": 469,
+      "price": 469,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warranty_type": "manufacturer",
@@ -5399,8 +5399,8 @@
     },
     {
       "code": "W1-093",
-      "price": 11549,
-      "old_price": 14436,
+      "price": 14436,
+      "old_price": null,
       "availability": true,
       "stock": 30,
       "warranty_type": "manufacturer",
