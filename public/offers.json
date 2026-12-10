@@ -1,6 +1,6 @@
 {
   "total": 166,
-  "updatedAt": "2026-12-09T09:42:34Z",
+  "updatedAt": "2026-12-10T08:56:08Z",
   "data": [
     {
       "code": "G1-010",
@@ -4536,7 +4536,7 @@
       "price": 3349,
       "old_price": 4188,
       "availability": true,
-      "stock": 40,
+      "stock": 39,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4558,7 +4558,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 40
+          "stock": 39
         }
       ]
     },
@@ -4839,7 +4839,7 @@
       "price": 2369,
       "old_price": 2958,
       "availability": true,
-      "stock": 50,
+      "stock": 49,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4861,7 +4861,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 50
+          "stock": 49
         }
       ]
     },
@@ -4905,7 +4905,7 @@
       "price": 1969,
       "old_price": 2466,
       "availability": true,
-      "stock": 105,
+      "stock": 104,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -4931,7 +4931,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 105
+          "stock": 104
         }
       ]
     },
