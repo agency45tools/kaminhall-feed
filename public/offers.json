@@ -1,6 +1,6 @@
 {
   "total": 166,
-  "updatedAt": "2026-12-14T12:11:49Z",
+  "updatedAt": "2026-12-15T10:56:51Z",
   "data": [
     {
       "code": "G1-010",
@@ -1089,8 +1089,8 @@
       "code": "AG-186",
       "price": 890,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -1116,7 +1116,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
@@ -2637,8 +2637,8 @@
       "code": "W1-009",
       "price": 132438,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 1,
       "warranty_type": "manufacturer",
       "warranty_period": 24,
       "days_to_dispatch": 2,
@@ -2656,7 +2656,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 0
+          "stock": 1
         }
       ]
     },
@@ -3002,7 +3002,7 @@
       "price": 749,
       "old_price": 936,
       "availability": true,
-      "stock": 66,
+      "stock": 65,
       "warranty_type": "manufacturer",
       "warranty_period": 12,
       "days_to_dispatch": 2,
@@ -3028,7 +3028,7 @@
       "warehouses": [
         {
           "id": "WH-01",
-          "stock": 66
+          "stock": 65
         }
       ]
     },
